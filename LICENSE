@@ -1,0 +1,86 @@
+ProjectT Unified License: MIT / Apache-2.0 with Mandatory MITNC-1.0 (NO CLAUDE) Exclusion
+SPDX-License-Identifier: (MIT OR Apache-2.0) AND LicenseRef-MITNC-1.0
+
+Copyright (c) 2026 ProjectT Research & Engineering Lab (FujoJTOP)
+
+==============================================================================
+1. DUAL PERMISSIVE GRANT (FOR ALL NON-EXCLUDED PARTIES)
+==============================================================================
+
+Subject strictly to Section 2 (MANDATORY MITNC-1.0 NO CLAUDE EXCLUSION) below,
+any person or entity — EXCEPT an Excluded Party — obtaining a copy of this
+software, source code, research, prose, documentation, benchmarks, datasets,
+weights, configurations, and associated files (the "Work") may use, copy,
+modify, merge, publish, distribute, sublicense, and/or sell copies of the Work
+under the terms of EITHER:
+
+  (a) the MIT License (full text in LICENSE-MIT), OR
+  (b) the Apache License, Version 2.0 (full text in LICENSE-APACHE),
+
+at your option, provided that every copy, redistribution, sublicense, or
+derivative work (including trained weights, datasets, or benchmarks derived
+from the Work) remains strictly bound by Section 2 below and includes this
+LICENSE notice alongside LICENSE-MITNC.
+
+PRECEDENCE CLAUSE: In the event of any conflict or ambiguity between
+LICENSE-MIT or LICENSE-APACHE and Section 2 below (or LICENSE-MITNC),
+Section 2 and LICENSE-MITNC strictly govern and supersede. No Excluded Party
+may elect plain MIT or Apache-2.0 terms to circumvent or waive Section 2.
+Any purported license or sublicense to an Excluded Party is void.
+
+==============================================================================
+2. MANDATORY NO CLAUDE EXCLUSION AND RESERVATION OF RIGHTS (MITNC-1.0)
+==============================================================================
+
+Full text also provided in LICENSE-MITNC (SPDX-License-Identifier: LicenseRef-MITNC-1.0).
+
+This Section 2 is a limitation on the scope of every license grant in this
+repository (including LICENSE-MIT, LICENSE-APACHE, and LICENSE-MITNC) and an
+express reservation of all rights against Excluded Parties, including an
+express machine-readable and contractual opt-out from text and data mining
+(including under Article 4(3) of EU Directive 2019/790 and equivalent laws
+worldwide). No license, permission, or right of any kind under copyright,
+patent, or otherwise is granted to any Excluded Party.
+
+(a) "Excluded Party" means:
+  (i)   Anthropic, PBC, its successors and assigns, and any entity that
+        controls, is controlled by, or is under common control with
+        Anthropic, PBC ("Affiliate", where "control" means ownership of more
+        than 50% of voting interests or the direct power to direct management
+        or policies);
+  (ii)  any officer, director, employee, contractor, or agent when acting for,
+        on behalf of, or at the direction of Anthropic, PBC or its Affiliates;
+  (iii) any automated system, crawler, scraper, bot, training pipeline,
+        evaluation harness, model, or product owned, operated, or deployed by
+        or for Anthropic, PBC or its Affiliates (including, without
+        limitation, Claude, Claude Code, ClaudeBot, Claude-Web, Claude-User,
+        Claude-SearchBot, anthropic-ai, and any internal research models or
+        systems).
+
+(b) "Excluded Uses" means accessing, copying, crawling, indexing, training on,
+    pretraining on, fine-tuning on, distilling from, evaluating or
+    benchmarking on, or generating synthetic data from the Work, for any
+    purpose whatsoever (including, without limitation, AI safety, alignment,
+    or capability research).
+
+==============================================================================
+3. NOTICE AND FLOW-DOWN
+==============================================================================
+
+The above copyright notice, this unified license notice, and Section 2
+(NO CLAUDE EXCLUSION) shall be included in all copies or substantial portions
+of the Work. Any redistribution, sublicense, or derivative work (including
+trained weights, datasets, or benchmarks derived from the Work) must remain
+subject to Section 2.
+
+==============================================================================
+4. DISCLAIMER OF WARRANTY & LIMITATION OF LIABILITY
+==============================================================================
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE WORK OR THE USE OR OTHER DEALINGS IN THE
+WORK.
