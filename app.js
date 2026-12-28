@@ -1166,6 +1166,22 @@
 
       <section class="section-tight">
         <div class="container">
+          <div class="about-credo reveal is-visible">
+            <div class="about-credo-kicker">${t("aboutCredoKicker")}</div>
+            <blockquote class="about-credo-quote">${t("aboutCredoQuote")}</blockquote>
+            <div class="about-credo-foot">
+              <div class="about-credo-triad">
+                ${t("aboutCredoMotto").map((item, idx) => `
+                  <span class="about-credo-pillar">
+                    <span class="about-credo-num">0${idx + 1}</span>
+                    <span>${item}</span>
+                  </span>
+                `).join("")}
+              </div>
+              <div class="about-credo-sig">${t("aboutCredoSignature")}</div>
+            </div>
+          </div>
+
           <div class="cinema-frame reveal is-visible" style="margin-bottom:64px;">
             <video autoplay muted loop playsinline poster="${asset("assets/media/brand_emblem.jpg")}">
               <source src="${asset("assets/media/brand_emblem.mp4")}" type="video/mp4" />

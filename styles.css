@@ -1181,6 +1181,75 @@ button {
 /* ==========================================================================
    About & Brand Showcase (/about/)
    ========================================================================== */
+.about-credo {
+  position: relative;
+  border-radius: var(--r-lg);
+  background: var(--bg-white);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--accent);
+  padding: 56px 60px 48px;
+  margin-bottom: 52px;
+  box-shadow: 0 20px 50px -30px rgba(20, 20, 19, 0.14);
+}
+.about-credo-kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 24px;
+}
+.about-credo-quote {
+  margin: 0;
+  font-family: "Newsreader", "Noto Serif SC", Georgia, serif;
+  font-size: clamp(23px, 2.7vw, 33px);
+  line-height: 1.56;
+  font-weight: 400;
+  letter-spacing: -0.012em;
+  color: var(--ink);
+  max-width: 920px;
+}
+.about-credo-foot {
+  margin-top: 38px;
+  padding-top: 28px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.about-credo-triad {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.about-credo-pillar {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border-radius: var(--r-pill);
+  background: var(--bg-soft);
+  border: 1px solid var(--line);
+  font-size: 14.5px;
+  font-weight: 600;
+  color: var(--ink);
+}
+.about-credo-num {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.about-credo-sig {
+  font-size: 17px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  color: var(--ink);
+}
+
 .brand-specimen-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -2289,5 +2358,6 @@ button {
   .cinema-overlay { flex-direction: column; align-items: flex-start; padding: 20px; }
   .rm-body { padding: 0 22px 24px; }
   .cta-band { padding: 36px 28px; }
+  .about-credo { padding: 34px 26px 30px; }
   .modal-sheet { padding: 24px 22px 32px; }
 }
