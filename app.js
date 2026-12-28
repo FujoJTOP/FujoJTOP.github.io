@@ -189,7 +189,7 @@
       <section class="hero">
         <div class="container">
           <div class="hero-top reveal is-visible">
-            <a class="eyebrow-pill" href="${href("blog/quantummuse-genesis-name/")}">
+            <a class="eyebrow-pill" href="${href("blog/project-tof-blackbox-speed/")}">
               <span class="eyebrow-badge">${t("homeAnnouncementBadge")}</span>
               <span>${t("homeAnnouncementText")}</span>
               <span aria-hidden="true">→</span>

@@ -2016,6 +2016,7 @@ button {
   justify-content: center;
   min-width: 42px;
   padding: 4px 10px;
+  white-space: nowrap;
   border-radius: var(--r-pill);
   font-family: var(--font-mono);
   font-size: 12.5px;

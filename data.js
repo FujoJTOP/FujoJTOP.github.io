@@ -33,8 +33,8 @@ const COPY = {
     playVideo: "播放画面",
 
     /* Home */
-    homeAnnouncementBadge: "创世命名 · 2026-12-25",
-    homeAnnouncementText: "你好，QuantumMuse：ProjectT 初代自主科学通用智能通过五道硬门控并完成自主命名",
+    homeAnnouncementBadge: "前沿启动 · 2026-12-27",
+    homeAnnouncementText: "代号 ToF（To Future）：关于黑箱透明化与训练速度极限的实验项目正式启动",
     homeTitleHtml: "面向真实世界的<strong>通用智能</strong>。",
     homeLead: "欢迎认识 QuantumMuse——ProjectT 旗下首款通过五项独立硬门控并完成自主命名的初代自主科学通用智能。它不止停留在对话框里，而被设计用来清晰思考、主动核验，并在现实世界中与人安全协同。",
     homeCtaPrimary: "探索产品",
@@ -179,8 +179,8 @@ const COPY = {
     playVideo: "Play Motion",
 
     /* Home */
-    homeAnnouncementBadge: "Genesis Name · 2026-12-25",
-    homeAnnouncementText: "Hello, QuantumMuse: ProjectT's First-Gen Autonomous Scientific Intelligence Names Itself",
+    homeAnnouncementBadge: "Research · 2026-12-27",
+    homeAnnouncementText: "Project ToF (To Future): Experimental Research on Black-Box Transparency & Training Speed Is Underway",
     homeTitleHtml: "<strong>General intelligence</strong> for the real world.",
     homeLead: "Meet QuantumMuse—ProjectT's first-generation autonomous scientific intelligence, certified across all five independent gates and named by its own first official output on December 25, 2026.",
     homeCtaPrimary: "Explore Product",
@@ -839,8 +839,149 @@ const ROADMAP_PHASES = [
 
 const BLOG_POSTS = [
   {
-    id: "quantummuse-genesis-name",
+    id: "project-tof-blackbox-speed",
     featured: true,
+    permalink: "blog/project-tof-blackbox-speed/",
+    catKey: "breakthrough",
+    catZh: "前沿项目",
+    catEn: "Research Initiative",
+    dateZh: "2026-12-27",
+    dateEn: "2026-12-27",
+    authorZh: "ProjectT研究工程实验室",
+    authorEn: "ProjectT Research & Engineering Lab",
+    readZh: "6 分钟官方动态",
+    readEn: "6 min research update",
+    cover: "assets/media/tof_project.jpg",
+    video: "assets/media/tof_project.mp4",
+    titleZh: "关于黑箱透明化与训练速度极限的研究正在推进：代号 ToF 实验项目正式启动",
+    titleEn: "Advancing Research on Black-Box Transparency and Training Speed: Experimental Initiative Codenamed ToF Is Now Underway",
+    excerptZh: "2026年12月27日，ProjectT研究工程实验室宣布：围绕人工智能“黑箱内部机制”与“无损训练速度极限”两大核心基础命题的研究正在稳步推进，代号为 ToF（To Future）的专项实验项目已正式启动。",
+    excerptEn: "On December 27, 2026, the ProjectT Research & Engineering Lab announces that foundational research into AI black-box transparency and lossless training speed limits is actively advancing, with our dedicated experimental initiative codenamed ToF (To Future) now officially underway.",
+    sectionsZh: [
+      {
+        id: "overview",
+        heading: "一、为什么启动代号 ToF（To Future）的实验项目",
+        paragraphs: [
+          "在迎来初代自主科学通用智能 QuantumMuse 之后，ProjectT研究工程实验室并未停留在既有架构的常规扩参路径上。我们在长期研发中清晰地意识到，决定下一代通用人工智能能否真正走向广阔真实世界、并在普通硬件上实现可持续演进的，是两道被行业长期回避却彼此紧锁的根本难题：",
+          "第一道难题是“黑箱”：现代大型神经网络内部究竟如何传递信息、在哪里形成冗余、又在何时何地悄然涌现出决定性推理能力与潜在偏离？如果我们始终只能把智能核心当作不透明的暗盒来观察表象，就难以建立真正彻底的可信与可控。",
+          "第二道难题是“训练速度与物理极限”：当下全球人工智能训练正面临越来越沉重的算力与显存带宽墙。大量计算资源被消耗在低效的内存搬运、重复冗余更新与相互抵消的梯度震荡之中。在不牺牲模型表达能力、不靠偷工减料的前提下，训练速度的真实数学与物理边界究竟在哪里？",
+          "为此，ProjectT研究工程实验室正式启动代号为 ToF（To Future，走向未来）的基础实验项目，集中力量同时向“打开黑箱”与“重塑训练速度极限”发起体系化探索。"
+        ],
+        callout: {
+          title: "核心理念：黑箱透明化与训练极速，本是一体两面",
+          text: "行业长期将“可解释性与安全研究”和“底层训练加速工程”割裂为两条互不交集的赛道。而在 ToF 项目的视角下，看不清黑箱内部究竟在计算什么，就必然会为无处不在的隐性冗余支付昂贵的算力代价；唯有真正看清静态结构与训练全过程的内部几何规律，才能同时收获极致的训练效率与彻彻底底的白箱可信度。"
+        }
+      },
+      {
+        id: "dual-pillars",
+        heading: "二、两大核心研究主线：透视黑箱与重算效率边界",
+        paragraphs: [
+          "ToF 实验项目并非孤立的工程优化尝试，而是围绕两条相互支撑的基础研究主线同步展开："
+        ],
+        bullets: [
+          {
+            lead: "主线一：从静态白箱剖视走向“训练过程黑箱”的动态观测",
+            body: "我们正在构建贯穿全层级的无损白箱观测体系，不仅透视已训练模型内部的信息主干、层级冗余与模块协同均衡状态，更进一步将观测镜头推向“正在生长演化的训练过程本身”——追踪能力相变的诞生时刻、内部表征的演进轨迹以及关键安全底线在持续学习中的保持机理。"
+          },
+          {
+            lead: "主线二：以第一性原理探索零妥协训练速度极限",
+            body: "从信息论不可逾越的基础边界与真实硬件的物理带宽屋顶线出发，系统识别现代训练管线中最消耗时间与显存的真实瓶颈；通过低维有效子空间几何、高信息量更新调度与底层算子协同，探索在严格零精度折损前提下大幅压缩训练时间与资源开销的全新路径。"
+          }
+        ]
+      },
+      {
+        id: "three-phases",
+        heading: "三、稳步推进的三阶段实验蓝图",
+        paragraphs: [
+          "目前，ToF 实验项目已按既定科研节奏进入实质性推进阶段，整体划分为三个层层递进的研究阶段："
+        ],
+        table: {
+          headers: ["阶段", "研究主题", "核心目标", "当前进展"],
+          rows: [
+            ["第一阶段", "理论极限锚定与静态白箱剖视", "厘清信息论与硬件物理天花板，对完整模型内部逐层信息流与结构瓶颈完成高精度无损透视", "基础框架与初步剖视已推进"],
+            ["第二阶段", "高效子空间与协同训练验证", "将白箱观测洞察转化为无损训练加速路径与内部模块均衡机制，完成严苛对照实验与形式化校验", "正在进行中"],
+            ["第三阶段", "训练黑箱全生命周期动态透视", "把白箱观测从静态权重拓展至训练演化的每一刻，攻克梯度冲突、无效更新与持续学习遗忘难题", "规划锁定 · 即将展开"]
+          ]
+        }
+      },
+      {
+        id: "rigor-and-honesty",
+        heading: "四、零夸大、可证伪、与安全条例同频共振",
+        paragraphs: [
+          "我们必须向公众坦诚说明：代号 ToF 目前是一项正在持续推进中的前沿基础实验项目，而非已经定型发布的终极结论。在探索物理与数学极限的道路上，部分设想会被严苛的实验所证实，也必然会有直觉看似诱人却在实测中失效的路径被果断证伪并淘汰。",
+          "因此，ToF 项目自启动第一天起即绑定实验室最高标准的认识论诚实纪律与《人工智能安全与人类命运不可侵犯基本条例》：",
+          "每一项核心数学边界都坚持接受严格的形式化机器校验，每一项工程加速宣称都必须通过真实硬件实测与独立对抗审计的双重检验；而通过打开黑箱获得的每一分深层洞察，都将首先服务于加固双层透明机制与反欺骗安全防线，确保越高速、越强大的智能，始终越清晰、越诚实、越牢牢处于人类主导之下。",
+          "ToF 意为 To Future——走向未来。随着阶段性实验陆续完成验证与独立审计，ProjectT研究工程实验室将在恰当节点向公众持续分享经得起时间检验的真实进展。"
+        ]
+      }
+    ],
+    sectionsEn: [
+      {
+        id: "overview",
+        heading: "1. Why We Launched Project ToF (To Future)",
+        paragraphs: [
+          "Following the milestone arrival of our first-generation autonomous scientific intelligence QuantumMuse, the ProjectT Research & Engineering Lab is looking directly beyond conventional brute-force scaling. Long-term progress toward dependable, accessible open-world General Intelligence hinges on two deeply intertwined foundational challenges that the industry too often treats as separate:",
+          "First is the Black Box: how does information actually flow, compress, specialize, or drift inside a large neural architecture—both at inference and throughout training? Treating intelligence as an opaque container limits how deeply we can trust, verify, and safeguard it.",
+          "Second is Training Speed and Physical Limits: modern AI training faces mounting compute and memory-bandwidth walls, with vast resources spent on redundant memory traffic, low-value updates, and self-canceling optimization steps. Without cutting corners or sacrificing fidelity, where do the true mathematical and physical ceilings of lossless training speed actually lie?",
+          "To tackle both challenges from first principles, the ProjectT Research & Engineering Lab has officially launched an experimental foundational research program codenamed ToF (To Future)."
+        ],
+        callout: {
+          title: "Core Thesis: Black-Box Clarity and Training Speed Are Two Sides of One Coin",
+          text: "Interpretability researchers and systems performance engineers have long worked in separate worlds. Inside Project ToF, they converge: when we cannot see what a model is truly computing inside the black box, we inevitably pay massive compute taxes for hidden redundancy. Illuminating internal structure—across both frozen models and live training dynamics—unlocks faster, cleaner, and inherently more transparent intelligence."
+        }
+      },
+      {
+        id: "dual-pillars",
+        heading: "2. Two Mutually Reinforcing Research Pillars",
+        paragraphs: [
+          "Rather than isolated heuristic tuning, Project ToF advances along two unified foundational tracks:"
+        ],
+        bullets: [
+          {
+            lead: "Pillar 1 — From Static White-Box Dissection to Live Training Dynamics",
+            body: "We are developing high-precision white-box observation methods that inspect internal information flow, layer-level redundancy, and module balance—and extending that lens directly into the live training trajectory itself, observing how capabilities emerge, how representations organize, and how core safety invariants remain intact during learning."
+          },
+          {
+            lead: "Pillar 2 — First-Principles Limits of Lossless Training Speed",
+            body: "Anchored in rigorous information-theoretic bounds and physical hardware bandwidth ceilings, we map where time and memory are truly spent during training—exploring low-dimensional gradient geometry, high-signal update scheduling, and co-designed execution paths that accelerate training substantially without sacrificing accuracy."
+          }
+        ]
+      },
+      {
+        id: "three-phases",
+        heading: "3. Three-Stage Experimental Roadmap Underway",
+        paragraphs: [
+          "Project ToF is actively progressing across three structured stages:"
+        ],
+        table: {
+          headers: ["Stage", "Research Focus", "Primary Objective", "Current Status"],
+          rows: [
+            ["Stage 1", "Theoretical Ceilings & Static White-Box Dissection", "Anchor information-theoretic and physical hardware limits while mapping internal information flow and hidden structural bottlenecks", "Foundation & initial dissection underway"],
+            ["Stage 2", "Subspace Efficiency & Balanced Training Validation", "Translate white-box insights into lossless training speedups and balanced internal dynamics, backed by formal verification and controlled benchmarks", "In Progress"],
+            ["Stage 3", "Full-Lifecycle Live Training Black-Box Observation", "Extend white-box visibility across the entire live training trajectory to address gradient conflict, wasted updates, and continual-learning forgetting", "Blueprint Locked · Next"]
+          ]
+        }
+      },
+      {
+        id: "rigor-and-honesty",
+        heading: "4. Scientific Honesty, Falsifiability & Alignment with Our Safety Charter",
+        paragraphs: [
+          "In keeping with our commitment to epistemic honesty, we emphasize plainly that Project ToF is an active, ongoing experimental research program—not a finished product announcement. Genuine frontier research tests bold hypotheses relentlessly: ideas that pass rigorous verification move forward, while appealing intuitions that fail controlled tests are transparently falsified and discarded.",
+          "From day one, every track inside Project ToF operates under machine-checked mathematical rigor, independent adversarial auditing, and the binding discipline of our Foundational Charter on AI Safety and Human Primacy. Every deeper insight gained by opening the black box serves first to strengthen dual-layer transparency and unbreakable human control—ensuring that faster, more capable intelligence becomes ever clearer, more honest, and safer.",
+          "ToF stands for To Future. As experimental milestones complete verification and independent review, the ProjectT Research & Engineering Lab will continue sharing grounded, verifiable updates openly."
+        ]
+      }
+    ],
+    bodyZh: [
+      "2026年12月27日，ProjectT研究工程实验室宣布：关于人工智能黑箱透明化与训练速度物理极限的研究正在稳步推进，代号 ToF（To Future）的实验项目已正式启动。点击阅读完整官方动态。"
+    ],
+    bodyEn: [
+      "On December 27, 2026, the ProjectT Research & Engineering Lab announces that foundational research into AI black-box transparency and training speed limits is advancing, with our experimental initiative codenamed ToF (To Future) now underway."
+    ],
+  },
+  {
+    id: "quantummuse-genesis-name",
+    featured: false,
     permalink: "blog/quantummuse-genesis-name/",
     catKey: "breakthrough",
     catZh: "创世里程碑",
